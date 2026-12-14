@@ -1,0 +1,128 @@
+{
+  "results": [
+    {
+      "channel": "chrome",
+      "id": "TC01",
+      "status": "Pass",
+      "detail": "NH 206, Dr. Sree Sree Shivakumara Swamiji Road, Tumakuru, Karnataka 572103"
+    },
+    {
+      "channel": "chrome",
+      "id": "TC02",
+      "status": "Pass",
+      "detail": "Google Maps can't find zzqvxx-location-98765"
+    },
+    {
+      "channel": "chrome",
+      "id": "TC03",
+      "status": "Pass",
+      "detail": "Siddaganga Institute Of Technology"
+    },
+    {
+      "channel": "chrome",
+      "id": "TC04",
+      "status": "Pass",
+      "detail": "Driving 8 min 3.9 km via Bangalore - Honnavar Hwy Fastest route, the usual traffic"
+    },
+    {
+      "channel": "chrome",
+      "id": "TC05",
+      "status": "Pass",
+      "detail": "Sorry, we could not calculate driving directions from \"Siddaganga Institute Of Technology, NH 206, Dr. Sree Sree Shivakumara Swamiji Road, Tumakuru, Karnataka 572103\" to \"Siddaganga Institute Of Technology, NH 206, Dr. Sree Sree Shivakumara Swamiji Road, Tumakuru, Karnataka 572103\""
+    },
+    {
+      "channel": "chrome",
+      "id": "TC06",
+      "status": "Pass",
+      "detail": "Driving 9 min 4.2 km via Bangalore - Honnavar Hwy and Bhagwan Mahaveer Rd"
+    },
+    {
+      "channel": "chrome",
+      "id": "TC07",
+      "status": "Pass",
+      "detail": "Driving 9 min 4.2 km via Bangalore - Honnavar Hwy and Bhagwan Mahaveer Rd"
+    },
+    {
+      "channel": "chrome",
+      "id": "Search timing 1",
+      "status": "Pass"
+    },
+    {
+      "channel": "chrome",
+      "id": "Route timing 1",
+      "status": "Pass"
+    },
+    {
+      "channel": "chrome",
+      "id": "Search timing 2",
+      "status": "Pass"
+    },
+    {
+      "channel": "chrome",
+      "id": "Route timing 2",
+      "status": "Pass"
+    },
+    {
+      "channel": "chrome",
+      "id": "Search timing 3",
+      "status": "Pass"
+    },
+    {
+      "channel": "chrome",
+      "id": "Route timing 3",
+      "status": "Pass"
+    },
+    {
+      "channel": "chrome",
+      "id": "TC11",
+      "status": "Pass",
+      "detail": "Search returned a matching result in all three throttled trials."
+    }
+  ],
+  "compatibility": [
+    {
+      "channel": "chrome",
+      "id": "TC12",
+      "status": "Pass"
+    },
+    {
+      "channel": "msedge",
+      "id": "TC12",
+      "status": "Pending"
+    }
+  ],
+  "performance": {
+    "search": {
+      "trials": [
+        1.2523944000000011,
+        1.1278017,
+        1.3244079000000055
+      ],
+      "average": 1.234868000000002
+    },
+    "route": {
+      "trials": [
+        1.4018846000000011,
+        0.840513300000006,
+        0.8051149999999979
+      ],
+      "average": 1.0158376333333352
+    },
+    "alternates": {
+      "trials": [
+        1.4101877999999997,
+        0.9462948000000033,
+        0.8696218000000008
+      ],
+      "average": 1.0753681333333347
+    },
+    "slowSearch": {
+      "trials": [
+        14.4025533,
+        15.415713300000004,
+        15.415792500000011
+      ],
+      "average": 15.078019700000004
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "google-maps-abl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node maps.mjs",
+    "test:headed": "node maps.mjs --headed",
+    "test:chrome": "node maps.mjs --headed --chrome-only"
+  },
+  "dependencies": {
+    "playwright": "^1.51.1"
+  }
+}
